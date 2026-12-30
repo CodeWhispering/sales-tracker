@@ -2,7 +2,7 @@
 
 # Controle de vendas
 
-[![Testes](https://github.com/NullVulp/sales-tracker/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/sales-tracker/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/sales-tracker/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/sales-tracker/actions/workflows/testes.yml)
 
 Registro de vendas com **metas mensais por vendedor** e **comissão por faixa de atingimento**. O painel mostra o mês: quanto já foi vendido e quanto deveria ter sido até hoje, a **projeção** para o fim do mês e quanto falta vender por dia. Também traz **ranking**, comparação com o mesmo período do mês anterior, margem bruta e **curva ABC** de produtos.
 
